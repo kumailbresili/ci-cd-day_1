@@ -1,0 +1,16 @@
+name: first workflow
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  firstjob:
+    runs-one: ubuntu-latest
+    steps:
+      - name: "welcome"
+        run: echo "hello my boy"
+  secondjob:
+    runs-on: ubuntu-latest
+    steps: 
+      - name: "bye"
+        run: echo "bye bro"
+        
